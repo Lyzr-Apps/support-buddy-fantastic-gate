@@ -1,0 +1,67 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "6971e8611d92f5e2dd22c49e",
+  "agent_purpose": "assistant",
+  "description": "Customer support agent that answers queries using website knowledge base with friendly conversational responses",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "string"
+      ],
+      "confidence": "number",
+      "follow_up_suggestions": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "To reset your password, please navigate to the login page and look for the 'Forgot Password?' link. Click on that link, and you will be prompted to enter your registered email address. After submitting your email, you'll receive a message with instructions on how to create a new password. If you don't receive the email promptly, please check your spam or junk folder.",
+      "sources": [
+        "Account Help",
+        "Password Management"
+      ],
+      "confidence": 0.95,
+      "follow_up_suggestions": [
+        "What should I do if I don't receive the password reset email?",
+        "Can I change my password once I'm logged in?",
+        "How do I update my email address on my account?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-09T16:37:41Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-22T09:06:35.990455",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "To reset your password, please navigate to the login page and look for the 'Forgot Password?' link. Click on that link, and you will be prompted to enter your registered email address. After submitting your email, you'll receive a message with instructions on how to create a new password. If you don't receive the email promptly, please check your spam or junk folder.",
+      "sources": [
+        "Account Help",
+        "Password Management"
+      ],
+      "confidence": 0.95,
+      "follow_up_suggestions": [
+        "What should I do if I don't receive the password reset email?",
+        "Can I change my password once I'm logged in?",
+        "How do I update my email address on my account?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-09T16:37:41Z"
+    }
+  },
+  "test_passed": true
+}

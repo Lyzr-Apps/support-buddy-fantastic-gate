@@ -1,0 +1,30 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "6971e8611d92f5e2dd22c49e",
+  "test_message": "How can I reset my password?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-22T09:06:35.988909",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "To reset your password, please navigate to the login page and look for the 'Forgot Password?' link. Click on that link, and you will be prompted to enter your registered email address. After submitting your email, you'll receive a message with instructions on how to create a new password. If you don't receive the email promptly, please check your spam or junk folder.",
+      "sources": [
+        "Account Help",
+        "Password Management"
+      ],
+      "confidence": 0.95,
+      "follow_up_suggestions": [
+        "What should I do if I don't receive the password reset email?",
+        "Can I change my password once I'm logged in?",
+        "How do I update my email address on my account?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-09T16:37:41Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"To reset your password, please navigate to the login page and look for the 'Forgot Password?' link. Click on that link, and you will be prompted to enter your registered email address. After submitting your email, you'll receive a message with instructions on how to create a new password. If you don't receive the email promptly, please check your spam or junk folder.\",\n    \"sources\": [\"Account Help\", \"Password Management\"],\n    \"confidence\": 0.95,\n    \"follow_up_suggestions\": [\n      \"What should I do if I don't receive the password reset email?\",\n      \"Can I change my password once I'm logged in?\",\n      \"How do I update my email address on my account?\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Support Agent\",\n    \"timestamp\": \"2024-06-09T16:37:41Z\"\n  }\n}"
+}

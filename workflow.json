@@ -1,0 +1,85 @@
+{
+  "workflow_name": "Customer Support System",
+  "workflow_type": "single_agent",
+  "created_at": "2026-01-22T00:00:00Z",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "Customer Query",
+      "nodeCategory": "input",
+      "position": { "x": 100, "y": 200 }
+    },
+    {
+      "id": "support_agent",
+      "type": "Agent",
+      "label": "Customer Support Agent",
+      "nodeCategory": "agent",
+      "position": { "x": 400, "y": 200 },
+      "data": {
+        "agent_id": "6971e8611d92f5e2dd22c49e",
+        "agent_name": "Customer Support Agent",
+        "description": "Answers customer queries by searching website content, provides accurate and helpful responses in a friendly conversational tone, handles follow-up questions with conversation context",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.4,
+        "top_p": 1,
+        "has_knowledge_base": true,
+        "rag_id": "6971e85057f90ab8a46eaaae",
+        "rag_name": "customersupportknowledgebase6ugz",
+        "trigger": "Send button in Chat Interface"
+      }
+    },
+    {
+      "id": "response_output",
+      "type": "Output",
+      "label": "Support Response",
+      "nodeCategory": "end",
+      "position": { "x": 700, "y": 200 }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "user_input",
+      "target": "support_agent"
+    },
+    {
+      "id": "e2",
+      "source": "support_agent",
+      "target": "response_output"
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": "6971e8611d92f5e2dd22c49e",
+      "name": "Customer Support Agent",
+      "type": "single",
+      "description": "Answers customer queries by searching website content, provides accurate and helpful responses in a friendly conversational tone, handles follow-up questions with conversation context",
+      "role": "Friendly Customer Support Assistant",
+      "goal": "Answer customer questions accurately using website knowledge base while maintaining a helpful and conversational tone",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "knowledge_base": {
+        "rag_id": "6971e85057f90ab8a46eaaae",
+        "rag_name": "customersupportknowledgebase6ugz",
+        "description": "Customer Support Knowledge Base - contains website content for answering queries"
+      },
+      "response_schema_file": "response_schemas/customer_support_agent_response.json",
+      "trigger": "Send button in Chat Interface"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "6971e85057f90ab8a46eaaae",
+      "rag_name": "customersupportknowledgebase6ugz",
+      "name": "Customer Support Knowledge Base",
+      "description": "Knowledge base containing website content to answer customer queries accurately",
+      "status": "ready_for_training",
+      "note": "User will provide website URL for crawling"
+    }
+  ]
+}
